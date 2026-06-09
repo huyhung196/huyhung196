@@ -1,7 +1,53 @@
+<!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:0F172A,50:2563EB,100:7C3AED&text=Cao%20Huy%20H%C6%B0ng&fontColor=FFFFFF&fontSize=42&fontAlignY=38&desc=Backend%20Engineer%20%7C%20AI%20Developer&descSize=16&descAlignY=60" width="100%" alt="Cao Huy Hưng - Backend Engineer | AI Developer" />
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0F172A,50:2563EB,100:7C3AED&text=Cao%20Huy%20H%C6%B0ng&fontColor=FFFFFF&fontSize=42&fontAlignY=38&desc=Backend%20Engineer%20%7C%20AI%20Developer&descSize=16&descAlignY=60"
+    width="100%"
+    alt="Cao Huy Hung"
+  />
 </p>
 
+<!-- Avatar -->
+<p align="center">
+  <img
+    src="https://github.com/Huyhung1906.png"
+    width="140"
+    alt="Cao Huy Hung"
+  />
+</p>
+
+<!-- Intro -->
+<h1 align="center">Cao Huy Hưng</h1>
+
+<p align="center">
+  <b>Backend Engineer • AI Developer</b>
+</p>
+
+<p align="center">
+  Building scalable backend systems, AI-powered applications,
+  and production-ready computer vision solutions.
+</p>
+
+<p align="center">
+  <a href="mailto:huyhungdp@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/hunghuycao196/">
+    <img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/Huyhung1906">
+    <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://huyhung196.github.io">
+    <img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=safari&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=2563EB&center=true&vCenter=true&width=700&lines=Backend+Engineer;AI+Developer;Computer+Vision+Engineer;FastAPI+%7C+RAG+%7C+YOLO+%7C+Azure" />
+</p>
 <p align="center">
   <a href="mailto:huyhungdp@gmail.com"><img src="https://img.shields.io/badge/Email-huyhungdp%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://www.linkedin.com/in/hunghuycao196/"><img src="https://img.shields.io/badge/LinkedIn-hunghuycao196-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
