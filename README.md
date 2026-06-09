@@ -10,8 +10,9 @@
 <!-- Avatar -->
 <p align="center">
   <img
-    src="https://github.com/Huyhung1906.png"
+    src="https://github.com/huyhung196.png"
     width="140"
+    style="border-radius:50%"
     alt="Cao Huy Hung"
   />
 </p>
