@@ -22,7 +22,7 @@
 
 ---
 <p align="center">
-  <img src="https://github.com/Huyhung1906.png" width="120" style="border-radius:50%"/>
+  <img src="https://github.com/huyhung196.png" width="120" style="border-radius:50%"/>
 </p>
 ## 👋 Xin chào! Tôi là Cao Huy Hưng
 
