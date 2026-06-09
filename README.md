@@ -16,9 +16,6 @@
     alt="Cao Huy Hung"
   />
 </p>
-<p align="center">
-  <b>Backend Engineer • AI Developer</b>
-</p>
 ---
 
 <p align="center">
