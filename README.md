@@ -16,34 +16,9 @@
     alt="Cao Huy Hung"
   />
 </p>
-
-<!-- Intro -->
-<h1 align="center">Cao Huy Hưng</h1>
-
 <p align="center">
   <b>Backend Engineer • AI Developer</b>
 </p>
-
-<p align="center">
-  Building scalable backend systems, AI-powered applications,
-  and production-ready computer vision solutions.
-</p>
-
-<p align="center">
-  <a href="mailto:huyhungdp@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/hunghuycao196/">
-    <img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/Huyhung1906">
-    <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://huyhung196.github.io">
-    <img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=safari&logoColor=white" />
-  </a>
-</p>
-
 ---
 
 <p align="center">
